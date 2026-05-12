@@ -1,0 +1,26 @@
+Keyword,Utterance,Response
+"hello,hi,greet,jambo","hello,hi,hey,greeting","Hello! i am your health assistance how can i help you"
+
+"head,pain,ache","i have a headache, my head hurts","Stay hydrated and rest in a dark room, if it persists see a doctor"
+
+"flu,cold,sick","how to prevent flu, avoiding getting sick","Washyour hand frequently, eat vitamins, get plenty of sleep"
+
+"stress,anxiety,overwhelmed","I feel stressed, I am overwhelmed","Try taking slow deep breaths, step away from what is stressing you, and take short breaks. If it continues, consider talking to someone you trust or a professional."
+
+"sleep,tired,insomnia","I can't sleep, I feel tired all the time","Maintain a regular sleep schedule, avoid screens before bed, and create a calm sleeping environment. If sleep problems persist, consult a healthcare provider."
+
+"food,diet,nutrition","What is a healthy diet?","A healthy diet includes fruits, vegetables, whole grains, proteins, and plenty of water. Try to limit processed foods and sugary drinks."
+
+"water,hydration,thirst","How much water should I drink?","Aim for about 6–8 glasses of water daily, but adjust based on your activity level and climate."
+
+"exercise,workout,fitness","How often should I exercise?","Try to get at least 30 minutes of moderate exercise most days of the week, such as walking, jogging, or cycling."
+
+"weight,loss,gain","How can I lose weight safely?","Focus on balanced meals, regular exercise, and consistency. Avoid extreme diets and aim for gradual, sustainable changes."
+
+"hygiene,clean,health","How can I maintain good hygiene?","Wash your hands regularly, bathe daily, brush your teeth twice a day, and keep your environment clean."
+
+"fever,temperature,sick","I have a fever","Stay hydrated, rest, and monitor your temperature. If it becomes very high or lasts more than a couple of days, seek medical advice."
+
+"cough,throat,irritation","I have a cough","Drink warm fluids, rest, and avoid irritants like smoke. If the cough persists or worsens, see a doctor."
+
+"mental,sad,depressed","I feel sad, I think I am depressed","It’s important to talk to someone you trust or a mental health professional. You are not alone, and help is available."

@@ -1,0 +1,41 @@
+body{
+    background-image:url(../images/background.webp);
+    background-size: 10px;
+    background-repeat:no no-repeat;
+}
+
+#para1{
+    color:black ;
+    background-color:orange ;
+    height: 100px ;
+}
+#para2{
+    color: blueviolet;
+    background-color: blue;
+    height:100px;
+}
+#para3{
+    color:pink;
+    background-color: brown;
+    height: 100px;
+}
+.para4{
+    color: orange;
+    background-color:green ;
+    height: 100px;
+}
+div{
+    color: aqua;
+    background-color: black;
+    height: 50px;
+    padding-left: 10px;
+    text-align:left;
+    text: shadow 200px;;
+    text-decoration: overline;
+    word-spacing: 10px;
+    text-shadow: 20px;
+    margin-bottom: auto;
+}
+
+
+
